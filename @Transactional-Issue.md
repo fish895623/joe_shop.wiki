@@ -1,0 +1,1 @@
+### @Transactional을 이용해 테스트 데이터가 롤백되어 DB에 남아있지 않더라도, auto increment로 지정한 ID는 계속해서 증가 한다...!!
